@@ -1,8 +1,8 @@
-// ISO-Designer ISO 11783   Version 5.6.2.5533 Jetter AG
+// ISO-Designer ISO 11783   Version 5.7.2.6664 Bucher Automation AG
 // Do not change!
 
-#include "DefaultPool.iop.h"
-#include "DefaultPool.c.h"
+#include "Standard.iop.h"
+#include "Standard.c.h"
 
 #define WORD(w)  (unsigned char)w, (unsigned char)(w >> 8)
 #define LONG(l)  (unsigned char)l, \
@@ -15,7 +15,7 @@
 #define MACRO(ev, id)    ev, id
 #define COLOR(c)         c
 
-const unsigned char ISO_OP_MEMORY_CLASS isoOP_DefaultPool[] = {
+const unsigned char ISO_OP_MEMORY_CLASS isoOP_Standard[] = {
 	17,
 	ID(WorkingSet_0), TYPEID_WORKSET, COLOR_SILVER, 1, ID(DataMask_M1), 1, 0, 2,
 		XYREF(OutputString_WorkingSet_0, 0, 60),
@@ -197,4 +197,4 @@ const unsigned char ISO_OP_MEMORY_CLASS isoOP_DefaultPool[] = {
 	ID(ObjectPointer_P1), TYPEID_OBJPTR, ID(ID_NULL), 
 	ID(AuxFunction2_X1), TYPEID_AUXFUNC2, COLOR(45), 130, 1, 
 		XYREF(Logos_icon, 0, 0),
-}; // isoOP_DefaultPool
+}; // isoOP_Standard
