@@ -1,4 +1,4 @@
-// ISO-Designer ISO 11783   Version 5.6.2.5533 Jetter AG
+// ISO-Designer ISO 11783   Version 5.7.2.6664 Bucher Automation AG
 // Do not change!
 
 #define WorkingSet_0_Offset                                     1
@@ -60,13 +60,13 @@
 
 #define ISO_OP_MEMORY_CLASS
 
-#define ISO_OP_DefaultPool_Size   1758
-extern const unsigned char ISO_OP_MEMORY_CLASS isoOP_DefaultPool[];
+#define ISO_OP_Standard_Size   1758
+extern const unsigned char ISO_OP_MEMORY_CLASS isoOP_Standard[];
 
-#define ISO_OP_DefaultPool_ObjectNumber     56
-extern const unsigned long ISO_OP_MEMORY_CLASS isoOP_DefaultPool_Offset[];
-extern const unsigned long ISO_OP_MEMORY_CLASS isoOP_DefaultPool_Offset_Id[];
-#define ISO_OP_DefaultPool_Scale_Offset      1
+#define ISO_OP_Standard_ObjectNumber     56
+extern const unsigned long ISO_OP_MEMORY_CLASS isoOP_Standard_Offset[];
+extern const unsigned long ISO_OP_MEMORY_CLASS isoOP_Standard_Offset_Id[];
+#define ISO_OP_Standard_Scale_Offset      1
 
 #define ID_NULL  0xFFFF
 
